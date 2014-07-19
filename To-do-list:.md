@@ -6,7 +6,7 @@
 * Quiz with video or audio
     * Youtube embed?
 * Allow a user group to view stored quiz results 
-    *ie to mark papers
+    * ie to mark papers
 * Drag and drop exam question order
 * Set a pass
 * Result differs on mark
