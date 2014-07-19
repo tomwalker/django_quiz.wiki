@@ -1,4 +1,3 @@
-* Class based views
 * Multiple choice with multiple correct answers.
 * EMQ style questions
 * Essay type questions
