@@ -9,5 +9,4 @@
 * Allow a user group to view stored quiz results 
     * ie to mark papers
 * Drag and drop exam question order
-* Result differs on mark
 * Progress bar 
