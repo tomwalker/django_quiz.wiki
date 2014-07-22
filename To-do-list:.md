@@ -6,7 +6,6 @@
 * Quiz with images
 * Quiz with video or audio
     * Youtube embed?
-* Allow a user group to view stored quiz results 
-    * ie to mark papers
+* Filter stored quiz results when marking by quiz name or user name
 * Drag and drop exam question order
 * Progress bar 
