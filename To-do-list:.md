@@ -8,3 +8,5 @@
     * Youtube embed?
 * Drag and drop exam question order
 * Progress bar 
+* Store users answers in JSON in the Sitting object
+    * Will be used for marking, especially for essay questions
