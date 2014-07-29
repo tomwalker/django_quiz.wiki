@@ -8,3 +8,4 @@
 * Drag and drop exam question order
 * Progress bar 
 * Make Python3 compatible
+* Add value to questions
