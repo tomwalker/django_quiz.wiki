@@ -6,5 +6,4 @@
     * Youtube embed?
 * Drag and drop exam question order
 * Progress bar 
-* Make Python3 compatible
 * Add score value to questions
